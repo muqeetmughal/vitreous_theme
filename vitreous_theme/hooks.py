@@ -25,7 +25,7 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/vitreous_theme/css/vitreous_theme.css"
+app_include_css = "/assets/vitreous_theme/css/vitreous_theme.css"
 # app_include_js = "/assets/vitreous_theme/js/vitreous_theme.js"
 
 # include js, css files in header of web template
